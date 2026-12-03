@@ -3,6 +3,5 @@
 - Upper Deck
 - Lower Deck
 - Engine Room
-- Bedroom
 ## All information found within the Power Point ##
 ## YouTube Presentation: ##
